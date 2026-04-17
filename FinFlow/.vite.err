@@ -1,0 +1,6 @@
+[2m17:55:51[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/login[39m
+Error: connect ECONNREFUSED 127.0.0.1:3001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1645:16)
+[2m19:28:50[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/layouts/AdminLayout.jsx (resolved id: C:/Users/Merlin/Desktop/FinFlow/src/layouts/AdminLayout.jsx) in C:/Users/Merlin/Desktop/FinFlow/src/App.jsx. Does the file exist?
+[2m19:34:29[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/pages/FileUploadPage.jsx (resolved id: C:/Users/Merlin/Desktop/FinFlow/src/pages/FileUploadPage.jsx) in C:/Users/Merlin/Desktop/FinFlow/src/App.jsx. Does the file exist?
+[2m19:37:33[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/pages/FileUploadPage.jsx (resolved id: C:/Users/Merlin/Desktop/FinFlow/src/pages/FileUploadPage.jsx) in C:/Users/Merlin/Desktop/FinFlow/src/App.jsx. Does the file exist?

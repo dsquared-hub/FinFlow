@@ -1,0 +1,35 @@
+
+> finflow@0.0.0 dev
+> vite --host 0.0.0.0
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m223[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.100.109:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m18:03:38[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LogsPage.jsx[22m
+[2m18:03:38[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/RequestDetailsPage.jsx[22m
+[2m18:03:38[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/admin/RequestUpdateModal.jsx[22m
+[2m18:03:38[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/admin/Timeline.jsx[22m
+[2m18:17:20[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/UserDetailsPage.jsx[22m
+[2m18:17:20[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m18:18:51[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/UserDetailsPage.jsx[22m
+[2m19:26:33[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m19:28:50[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layouts/AdminLayout.jsx[22m
+[2m19:30:19[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layouts/AdminLayout.jsx[22m
+[2m19:30:37[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m19:32:30[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m19:32:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layouts/AdminLayout.jsx[22m
+[2m19:32:50[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m19:34:29[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/FileUploadPage.jsx[22m
+[2m19:35:12[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/FileUploadPage.jsx[22m
+[2m19:35:23[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/FileUploadPage.jsx[22m
+[2m19:35:38[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m19:37:33[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/FileUploadPage.jsx[22m
+[2m19:38:45[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/FileUploadPage.jsx[22m
+[2m19:38:48[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m19:40:46[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/FileUploadPage.jsx[22m
+[2m19:40:58[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m19:42:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/FileUploadPage.jsx[22m
+[2m19:42:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m

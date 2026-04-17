@@ -1,0 +1,90 @@
+
+> finflow@0.0.0 dev
+> vite --host 0.0.0.0 --port 5173
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m222[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.100.109:[1m5173[22m/[39m
+[2m15:52:35[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/DashboardPage.jsx[22m
+[2m15:53:22[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/DashboardPage.jsx[22m
+[2m15:55:24[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/DashboardPage.jsx[22m
+[2m15:56:19[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/DashboardPage.jsx[22m
+[2m15:56:44[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m15:58:05[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/DashboardPage.jsx[22m
+[2m15:59:15[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/DashboardPage.jsx[22m
+[2m15:59:43[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:00:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layouts/AdminLayout.jsx[22m
+[2m16:02:16[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layouts/AdminLayout.jsx[22m
+[2m16:02:44[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:04:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m16:04:41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LoginPage.jsx[22m
+[2m16:05:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LoginPage.jsx[22m
+[2m16:05:12[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layouts/AdminLayout.jsx[22m
+[2m16:05:16[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/RequestsPage.jsx[22m
+[2m16:05:50[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/RequestsPage.jsx[22m
+[2m16:09:26[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:12:17[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:15:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/DashboardPage.jsx[22m
+[2m16:16:21[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/DashboardPage.jsx[22m
+[2m16:18:46[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:18:56[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:19:08[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:19:30[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:22:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LogsPage.jsx[22m
+[2m16:22:35[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LogsPage.jsx[22m
+[2m16:22:38[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Modal.jsx[22m
+[2m16:22:45[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Modal.jsx[22m
+[2m16:22:52[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:25:17[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LogsPage.jsx[22m
+[2m16:25:45[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LogsPage.jsx[22m
+[2m16:25:58[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:27:33[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:27:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:29:33[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:30:36[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:31:41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:33:25[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LoginPage.jsx[22m
+[2m16:34:26[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LoginPage.jsx[22m
+[2m16:34:46[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LoginPage.jsx[22m
+[2m16:34:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:34:59[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:46:04[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/DashboardPage.jsx[22m
+[2m16:47:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/DashboardPage.jsx[22m
+[2m16:47:35[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/RequestsPage.jsx[22m
+[2m16:48:15[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/RequestsPage.jsx[22m
+[2m16:48:18[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/UsersPage.jsx[22m
+[2m16:48:56[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/UsersPage.jsx[22m
+[2m16:49:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/admin/RequestUpdateModal.jsx[22m
+[2m16:49:20[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/admin/RequestUpdateModal.jsx[22m
+[2m16:49:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:49:49[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:55:25[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/RequestDetailsPage.jsx[22m
+[2m16:55:55[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/RequestDetailsPage.jsx[22m
+[2m16:55:59[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/admin/Timeline.jsx[22m
+[2m16:56:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/admin/Timeline.jsx[22m
+[2m16:56:21[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:56:32[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m17:09:35[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/RequestsPage.jsx[22m
+[2m17:13:45[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LoginPage.jsx[22m
+[2m17:14:30[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LoginPage.jsx[22m
+[2m17:14:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/RequestsPage.jsx[22m
+[2m17:17:55[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LoginPage.jsx[22m
+[2m17:17:55[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/RequestsPage.jsx[22m
+[2m17:18:30[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m17:21:36[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LoginPage.jsx[22m
+[2m17:21:58[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layouts/AdminLayout.jsx[22m
+[2m17:22:14[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m17:23:35[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layouts/AdminLayout.jsx[22m
+[2m17:23:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layouts/AdminLayout.jsx[22m
+[2m17:34:35[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LoginPage.jsx[22m
+[2m17:34:35[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/RequestsPage.jsx[22m
+[2m17:39:02[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layouts/AdminLayout.jsx[22m
+[2m17:40:31[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/DashboardPage.jsx[22m
+[2m17:44:00[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/UsersPage.jsx[22m
+[2m17:44:00[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/admin/UserFormModal.jsx[22m
+[2m17:49:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/UserDetailsPage.jsx[22m
+[2m17:53:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m17:53:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/UserDetailsPage.jsx[22m
+[2m17:53:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layouts/AdminLayout.jsx[22m
